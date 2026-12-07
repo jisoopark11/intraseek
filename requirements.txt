@@ -1,6 +1,6 @@
 # Core Streamlit and UI
 streamlit==1.38.0
-Pillow==10.0.0
+Pillow==13.0.0
 
 # Environment and Configuration
 python-dotenv==1.0.1

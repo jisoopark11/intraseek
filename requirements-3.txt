@@ -231,7 +231,7 @@ pdf2image==1.17.0 ; python_version >= "3.11" and python_version < "3.12"
 pdfminer-six==20231228 ; python_version >= "3.11" and python_version < "3.12"
 pdfplumber==0.11.4 ; python_version >= "3.11" and python_version < "3.12"
 pexpect==4.9.0 ; python_version >= "3.11" and python_version < "3.12" and (sys_platform != "win32" and sys_platform != "emscripten")
-pillow==10.4.0 ; python_version >= "3.11" and python_version < "3.12"
+pillow==13.0.0 ; python_version >= "3.11" and python_version < "3.12"
 pinecone-client[grpc]==3.2.2 ; python_version >= "3.11" and python_version < "3.12"
 pinecone-text==0.9.0 ; python_version >= "3.11" and python_version < "3.12"
 platformdirs==4.2.2 ; python_version >= "3.11" and python_version < "3.12"
