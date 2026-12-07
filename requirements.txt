@@ -8,7 +8,7 @@ pyyaml==6.0.1
 
 # LangChain Core
 langchain==0.2.16
-langchain-core==0.2.16
+langchain-core==1.3.3
 langchain-community==0.2.16
 
 # LangChain Integrations
