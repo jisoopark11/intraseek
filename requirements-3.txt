@@ -204,7 +204,7 @@ nvidia-nvtx-cu12==12.1.105 ; platform_system == "Linux" and platform_machine == 
 oauthlib==3.2.2 ; python_version >= "3.11" and python_version < "3.12"
 olefile==0.47 ; python_version >= "3.11" and python_version < "3.12"
 omegaconf==2.3.0 ; python_version >= "3.11" and python_version < "3.12"
-onnx==1.14.1 ; python_version >= "3.11" and python_version < "3.12"
+onnx==1.22.0 ; python_version >= "3.11" and python_version < "3.12"
 onnxruntime==1.19.0 ; python_version >= "3.11" and python_version < "3.12"
 open-clip-torch==2.26.1 ; python_version >= "3.11" and python_version < "3.12"
 openai==1.43.0 ; python_version >= "3.11" and python_version < "3.12"
