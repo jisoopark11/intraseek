@@ -201,7 +201,7 @@ nvidia-cusparse-cu12==12.1.0.106 ; platform_system == "Linux" and platform_machi
 nvidia-nccl-cu12==2.19.3 ; platform_system == "Linux" and platform_machine == "x86_64" and python_version >= "3.11" and python_version < "3.12"
 nvidia-nvjitlink-cu12==12.6.68 ; platform_system == "Linux" and platform_machine == "x86_64" and python_version >= "3.11" and python_version < "3.12"
 nvidia-nvtx-cu12==12.1.105 ; platform_system == "Linux" and platform_machine == "x86_64" and python_version >= "3.11" and python_version < "3.12"
-oauthlib==3.2.2 ; python_version >= "3.11" and python_version < "3.12"
+oauthlib==4.0.1 ; python_version >= "3.11" and python_version < "3.12"
 olefile==0.47 ; python_version >= "3.11" and python_version < "3.12"
 omegaconf==2.3.0 ; python_version >= "3.11" and python_version < "3.12"
 onnx==1.14.1 ; python_version >= "3.11" and python_version < "3.12"
